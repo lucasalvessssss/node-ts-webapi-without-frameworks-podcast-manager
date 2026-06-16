@@ -1,0 +1,20 @@
+[
+    {
+      "podcastName": "flow",
+      "episode": "CBUM - Flow #319",
+      "videoId": "pQSuQmUfS30",
+      "categores": ["saúde","bodybuilder"]
+      },
+    {
+      "podcastName": "flow",
+      "episode": "RUBENS BARRICHELLO - Flow #339",
+      "videoId": "4KDGTdioV4I",
+      "categories": ["esporte", "corrida"]
+     },
+     {
+      "podcastName": "venus",
+      "episode": "Xuxa",
+      "videoId": "0000",
+      "categories": ["cantora"]
+     }
+  ]
